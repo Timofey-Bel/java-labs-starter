@@ -1,0 +1,54 @@
+package edu.course.lab06;
+
+// Минимальная задача из ЛР 5: нужны id, категория, часы и статус.
+public class ProjectTask {
+
+    private String id;
+    private String title;
+    private String category;
+    private int estimatedHours;
+    private TaskStatus status;
+
+    public ProjectTask(String id, String title, String category, int estimatedHours, TaskStatus status) {
+        if (id == null || id.isBlank()) {
+            throw new IllegalArgumentException("id не может быть пустым");
+        }
+        if (title == null || title.isBlank()) {
+            throw new IllegalArgumentException("title не может быть пустым");
+        }
+        if (category == null || category.isBlank()) {
+            throw new IllegalArgumentException("category не может быть пустой");
+        }
+        if (estimatedHours <= 0) {
+            throw new IllegalArgumentException("Оценка в часах должна быть больше нуля");
+        }
+        if (status == null) {
+            throw new IllegalArgumentException("Статус не может быть null");
+        }
+        this.id = id;
+        this.title = title;
+        this.category = category;
+        this.estimatedHours = estimatedHours;
+        this.status = status;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public int getEstimatedHours() {
+        return estimatedHours;
+    }
+
+    public TaskStatus getStatus() {
+        return status;
+    }
+}
