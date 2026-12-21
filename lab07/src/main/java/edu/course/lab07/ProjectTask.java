@@ -3,11 +3,11 @@ package edu.course.lab07;
 // Минимальная задача из ЛР 6: статус, категория, название и трудоемкость.
 public class ProjectTask {
 
-    private String id;
-    private String title;
-    private String category;
-    private int estimatedHours;
-    private TaskStatus status;
+    private final String id;
+    private final String title;
+    private final String category;
+    private final int estimatedHours;
+    private final TaskStatus status;
 
     public ProjectTask(String id, String title, String category, int estimatedHours, TaskStatus status) {
         if (id == null || id.isBlank()) {
